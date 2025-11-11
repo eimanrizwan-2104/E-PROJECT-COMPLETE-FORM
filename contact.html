@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyeonic-Static Website</title>
+  <link rel="stylesheet" href="./style.css">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="contact">
+      <a href=""><i class="fa-solid fa-envelope"></i>Eyeonic@gmail.com</a>
+      <a href="">
+        <i class="fa-solid fa-location-dot"></i>gulshan-e-qabal Karachi-Pakistan</a>
+    </div>
+
+    <div class="social-icons">
+      <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+      <a href=""><i class="fa-brands fa-instagram"></i></a>
+      <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+    </div>
+  </div>
+
+  <!-- =================== -->
+
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="./logo.png" alt="" width="120px"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./index.HTML">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./aboutus.html">About us</a>
+          </li>
+
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">Shop</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="./contact.html">Contact us</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search Product" aria-label="Search">
+          <button class="btn btn-secondary" type="submit">Enter</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+<!-- ======================================== -->
+
+
+<!-- EYEONIC Contact Section -->
+  <section id="contact" class="eyeonic-contact">
+    <div class="container">
+      <!-- Left Side (Form + Info) -->
+      <div class="contact-left">
+        <h2 class="contact-heading">CONTACT US — EYEONIC</h2>
+        <p class="sub">Questions about frames, lenses, or fittings? Send us a message — we’ll respond soon.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="row">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="name" required placeholder="Your name">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" required placeholder="you@domain.com">
+            </label>
+          </div>
+
+          <div class="row">
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" id="phone" placeholder="+92 3xx xxx xxxx">
+            </label>
+            <label>
+              <span>Interest</span>
+              <select name="interest" id="interest">
+                <option value="">Select — frames / lenses / appointment</option>
+                <option value="frames">Frames</option>
+                <option value="lenses">Lenses</option>
+                <option value="appointment">Appointment / Fitting</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="full">
+            <span>Message</span>
+            <textarea name="message" id="message" rows="5" placeholder="Tell us what you’re looking for..."></textarea>
+          </label>
+
+          <div class="actions">
+            <button type="submit" class="btn">Send Message</button>
+            <div id="formStatus" role="status"></div>
+          </div>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>Visit us</strong></p>
+          <p>📍 EYEONIC Store — [Your Street], [City], [Country]</p>
+          <p>📞 <a href="tel:+923001234567">+92 300 1234567</a> | ✉️ <a href="eyeonic@gmail.com">eyeonic@gmail.com</a></p>
+          <p>⏰ Mon–Sat: 10:00 — 19:00</p>
+        </div>
+      </div>
+
+      <!-- Right Side (Map) -->
+      <aside class="contact-right">
+        <h3 class="map-title">Our Location</h3>
+        <div class="map-wrap">
+          <!-- Replace the src below with your own Google Maps embed link -->
+          <iframe 
+            title="EYEONIC location map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.9626444041446!2d67.0217725!3d24.865125400000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e1358629bf7%3A0x57ab3d0f80a8c4e!2zVGhlIENlbnRyYWwgTWFsbCAmIFBsYXphINiv24wg2LPbjNmG2bnYsdmEINmF2KfZhCDYp9uM2YbaiCDZvtmE2KfYstuB!5e0!3m2!1sen!2s!4v1762859836165!5m2!1sen!2s"
+            width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+
+
+        <div class="mini-places">
+          <p><strong>Nearest landmark:</strong> [e.g., Central Mall]</p>
+          <p><strong>Parking:</strong> Street + private lot available</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+
+
+
+
+ <!-- =============================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h2>About Us</h2>
+        <p>We provide a wide range of high-quality eyewear including prescription glasses, contact lenses, and stylish
+          sunglasses. Our goal is to help you see clearly and look your best with comfort and confidence.</p>
+      </div>
+
+      <div class="footer-section links">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="./aboutus.html">about us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Shop</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h2>Contact Info</h2>
+        <ul>
+          <li><i class="fas fa-map-marker-alt"></i> GULSHAN 2,KARACHI-PAKISTAN</li>
+          <li><i class="fas fa-phone"></i> +92 123******</li>
+          <li><i class="fas fa-envelope"></i> Eyeonic@gmail..com</li>
+        </ul>
+      </div>
+
+      <div class="footer-section social">
+        <h2>Follow Us</h2>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <p>© 2025 Eyeonic. All rights reserved.</p>
+  </div>
+
+  <!-- Font Awesome (for icons) -->
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</html>
